@@ -1,0 +1,1 @@
+import{t as e}from"./base.BW8gHuGE.js";`serviceWorker`in navigator&&addEventListener(`load`,()=>navigator.serviceWorker.register(e(`/sw.js`)).catch(()=>{}));

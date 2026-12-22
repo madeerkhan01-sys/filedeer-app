@@ -1,0 +1,1 @@
+var e=`/filedeer-app`.replace(/\/$/,``),t=t=>`${e}${t}`;export{t};
